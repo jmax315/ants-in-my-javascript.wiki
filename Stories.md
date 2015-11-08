@@ -1,4 +1,4 @@
-1. Create a 10x10 board and display it
+1. **done** Create a 10x10 board and display it
 
     All squares are initially white.
 
@@ -6,3 +6,5 @@
 
     The ant should be at 5,5
     The ant should be facing north
+
+1. Step the ant according to the rules.

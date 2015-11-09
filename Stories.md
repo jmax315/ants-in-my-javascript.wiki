@@ -5,6 +5,7 @@
 1. **done** Place an ant on the board
 
     The ant should be at 5,5
+
     The ant should be facing north
 
 1. Step the ant according to the rules.

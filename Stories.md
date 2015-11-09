@@ -2,9 +2,15 @@
 
     All squares are initially white.
 
-1. Place an ant on the board
+1. **done** Place an ant on the board
 
     The ant should be at 5,5
     The ant should be facing north
 
 1. Step the ant according to the rules.
+
+1. The size of the board should be variable
+
+1. The ant should wrap when it walks off a board edge.
+
+1. The initial color of the board should be variable.

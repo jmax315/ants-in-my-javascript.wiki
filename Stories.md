@@ -12,6 +12,6 @@
 
 1. The size of the board should be variable
 
-1. The ant should wrap when it walks off a board edge.
+1. *in progress* The ant should wrap when it walks off a board edge.
 
 1. The initial color of the board should be variable.

@@ -8,7 +8,7 @@
 
     The ant should be facing north
 
-1. Step the ant according to the rules.
+1. **done** Step the ant according to the rules.
 
 1. The size of the board should be variable
 

@@ -12,6 +12,10 @@
 
 1. The size of the board should be variable
 
-1. *in progress* (branch ant-wraps) The ant should wrap when it walks off a board edge.
+1. **done** (branch ant-wraps) The ant should wrap when it walks off a board edge.
 
 1. The initial color of the board should be variable.
+
+1. There should be a start/stop button
+
+1. The update speed should be variable

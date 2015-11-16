@@ -3,6 +3,7 @@ Welcome to the ants-in-my-javascript wiki!
 This is a JavaScript implementaton of Langton's Ant, running entirely in the browser.
 
 Here's the list of [[Stories]]
+And here are some [[Annoyances]] that I don't have a story to drive me to fix yet.
 
 Some random notes:
 
